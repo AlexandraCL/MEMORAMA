@@ -1,0 +1,25 @@
+<resources>
+    <string name="cartas">Cartas del juego</string>
+    <string name="open_drawer">Abrir menú</string>
+    <string name="close_drawer">Cerrar menú</string>
+
+
+    <string name="app_name">Memorama</string>
+
+    <string-array name="temas_array">
+        <item>Animales</item>
+        <item>Frutas</item>
+        <item>Transportes</item>
+    </string-array>
+
+    <string-array name="tamanos_array">
+        <item>4x4</item>
+        <item>4x5</item>
+    </string-array>
+
+
+    //Lo agregue Solución: Usa strings.xml con placeholders.
+    //<string name="texto_movimientos">Movimientos: %1$d</string>
+
+
+</resources>
